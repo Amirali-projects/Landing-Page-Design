@@ -1,0 +1,149 @@
+/* Global Styles & Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-color: #007bff; /* A placeholder blue, adjust as needed */
+  --secondary-color: #2D3748; /* Dark gray for headings */
+  --text-color: #4A5568; /* Slightly lighter gray for body text */
+  --background-color: #F8F9FA;
+  --card-bg-color: #FFFFFF;
+  --icon-color: #12B0C4; /* The teal color for icons and sub-heading */
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background-color);
+  line-height: 1.6;
+}
+
+.landing-page-container {
+  max-width: 1200px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Header Section */
+.header-section {
+  text-align: left;
+}
+
+.sub-heading {
+  color: var(--icon-color);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.main-heading {
+  color: var(--secondary-color);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* Main Content - Two Columns */
+.content-section {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+/* Left Column - Image */
+.image-column {
+  flex: 1;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px var(--shadow-color), 0 4px 6px -2px var(--shadow-color);
+}
+
+/* Right Column - Card */
+.card-column {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.feature-card {
+  background-color: var(--card-bg-color);
+  border-radius: 1rem;
+  padding: 2.5rem;
+  box-shadow: 0 10px 15px -3px var(--shadow-color), 0 4px 6px -2px var(--shadow-color);
+}
+
+.card-title {
+  color: var(--secondary-color);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.card-text {
+  color: var(--text-color);
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* Feature List */
+.feature-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.icon-wrapper {
+  background-color: #ECF7F8;
+  color: var(--icon-color);
+  font-size: 1.25rem;
+  padding: 0.6rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.5rem;
+  min-height: 2.5rem;
+}
+
+.item-title {
+  color: var(--secondary-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.item-description {
+  color: var(--text-color);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-top: 0.25rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+  .content-section {
+    flex-direction: column;
+  }
+
+  .landing-page-container {
+    margin: 2rem auto;
+  }
+}

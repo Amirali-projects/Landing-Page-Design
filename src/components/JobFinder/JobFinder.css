@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+:root {
+  --background-color: #f8f9fa;
+  --text-color: #2D3748;
+  --secondary-text-color: #4A5568;
+  --subtitle-color: #12B0C4;
+  --card-bg-color: #FFFFFF;
+  --icon-bg-color-1: #E6F6F8;
+  --icon-bg-color-2: #E9EDFF;
+  --icon-color-1: #12B0C4;
+  --icon-color-2: #3E54C2;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* Main container for the entire section */
+.job-finder-section {
+  font-family: 'Inter', sans-serif;
+  padding: 6rem 2rem;
+  background-color: var(--background-color);
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Updated header styling for new alignment */
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.header-text-group {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  max-width: 800px;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--subtitle-color);
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+  text-align: center; /* Center the subtitle */
+}
+
+.main-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: var(--text-color);
+  text-align: center; /* Center the title */
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 1rem;
+  color: var(--secondary-text-color);
+  text-align: center; /* Center the description */
+  margin-top: 1rem;
+}
+
+/* Grid for the feature cards */
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  text-align: center; /* Center text within cards */
+}
+
+/* Individual feature card styling */
+.feature-card {
+  background-color: var(--card-bg-color);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center content horizontally */
+}
+
+/* Hover effect on cards */
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.icon-container {
+  width: 4rem;
+  height: 4rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+}
+
+/* Alternating colors for icon containers */
+.feature-grid .feature-card:nth-child(2n+1) .icon-container {
+  background-color: var(--icon-bg-color-1);
+  color: var(--icon-color-1);
+}
+
+.feature-grid .feature-card:nth-child(2n) .icon-container {
+  background-color: var(--icon-bg-color-2);
+  color: var(--icon-color-2);
+}
+
+.feature-card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  color: var(--secondary-text-color);
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (min-width: 769px) {
+  .header-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Align all content to the left */
+  }
+
+  .subtitle {
+    text-align: left;
+  }
+
+  .main-title {
+    text-align: left;
+  }
+
+  .description {
+    text-align: left; /* Align description to the left */
+  }
+}

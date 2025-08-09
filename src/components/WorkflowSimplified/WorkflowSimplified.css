@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Main container for the entire section */
+.workflow-section {
+  font-family: 'Inter', sans-serif;
+  padding: 4rem 2rem;
+  background-color: #f8f9fa;
+}
+
+.content-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #17a2b8; /* A teal-like color to match the design */
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.main-title {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: #212529;
+  margin-bottom: 3rem;
+  text-align: left;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  align-items: center;
+}
+
+.image-container {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.text-and-features {
+  width: 100%;
+  max-width: 600px;
+  text-align: left;
+}
+
+.text-content h2 {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 700;
+  color: #17a2b8; /* Matching the subtitle color */
+  margin-bottom: 1rem;
+}
+
+.text-content p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #6c757d;
+  margin-bottom: 2rem;
+}
+
+.feature-boxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.feature-box {
+  flex: 1 1 200px; /* Flexbox for responsive boxes */
+  background-color: #fcebeb; /* A light pink color to match */
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.feature-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #dc3545; /* A darker pink/red for the numbers */
+  margin-bottom: 0.5rem;
+}
+
+.feature-label {
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (min-width: 992px) {
+  .main-content {
+    flex-direction: row;
+    gap: 4rem;
+    align-items: flex-start;
+  }
+  .image-container {
+    width: 50%;
+  }
+  .text-and-features {
+    width: 50%;
+  }
+  .main-title {
+    text-align: left;
+  }
+}

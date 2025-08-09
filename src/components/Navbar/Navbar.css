@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --primary-text-color: #2D3748;
+  --secondary-text-color: #4A5568;
+  --accent-color: #12B0C4;
+  --button-hover-bg: rgba(18, 176, 196, 0.1);
+  --button-border-color: #12B0C4;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background-color: white;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.navbar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--primary-text-color);
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  gap: 2rem;
+  flex-wrap: nowrap; /* Prevent links from wrapping */
+}
+
+.navbar-links li a {
+  text-decoration: none;
+  color: var(--secondary-text-color);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: color 0.3s ease;
+  white-space: nowrap; /* Prevent link text from wrapping */
+}
+
+.navbar-links li a:hover {
+  color: var(--accent-color);
+}
+
+.dropdown-link a {
+  cursor: pointer;
+}
+
+.navbar-buttons {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-outline,
+.btn-filled {
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s ease;
+}
+
+.btn-outline {
+  background-color: transparent;
+  border: 1px solid var(--button-border-color);
+  color: var(--button-border-color);
+}
+
+.btn-outline:hover {
+  background-color: var(--button-hover-bg);
+}
+
+.btn-filled {
+  background-color: var(--accent-color);
+  color: white;
+  border: 1px solid var(--accent-color);
+}
+
+.btn-filled:hover {
+  background-color: #0f93a3;
+  border-color: #0f93a3;
+}
+
+/* Mobile-first approach - Hamburger menu icon */
+.menu-icon {
+  font-size: 1.5rem;
+  color: var(--primary-text-color);
+  cursor: pointer;
+  display: none; /* Hide on desktop */
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 1024px) {
+  .navbar-links {
+    gap: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem 5%;
+  }
+
+  .navbar-header {
+    width: 100%;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar-links,
+  .navbar-buttons {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 1rem;
+    gap: 0.5rem;
+  }
+
+  .navbar-links.open,
+  .navbar-buttons.open {
+    display: flex;
+  }
+  
+  .navbar-links li a {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f0f0f0;
+  }
+}

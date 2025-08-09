@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Main container for the entire section */
+.cta-section {
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 6rem 2rem;
+  background: linear-gradient(to right, #00b09b, #3366ff); /* A gradient to match the design */
+  color: white;
+  min-height: 400px;
+}
+
+.cta-content {
+  max-width: 800px;
+}
+
+.cta-content h1 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  font-weight: 400;
+  margin-bottom: 2.5rem;
+  line-height: 1.5;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap; /* Allows buttons to wrap on smaller screens */
+}
+
+/* Button 1 (Hire Providers) */
+.button-1 {
+  background-color: white;
+  color: #3366ff;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button-1:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+/* Button 2 (Join Provider Network) */
+.button-2 {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.button-2:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 500px) {
+  .cta-buttons {
+    flex-direction: column;
+  }
+}

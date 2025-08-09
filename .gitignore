@@ -1,0 +1,46 @@
+# Dependencies
+/node_modules
+
+# Build output
+/build
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / Editor settings
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Optional: test coverage output
+/coverage
+
+# Optional: temporary files
+*.tmp
+
+# If you use npm cache files
+package-lock.json
+
+# If you use yarn
+yarn.lock
+
+# If you use pnpm
+pnpm-lock.yaml
+
+# If you use storybook
+storybook-static/
+
+# If you use ESLint cache
+.eslintcache
